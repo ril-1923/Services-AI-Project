@@ -1,0 +1,642 @@
+/* Custom CSS for Service Business Website */
+
+/* Root Variables */
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --warning-color: #ffc107;
+    --danger-color: #dc3545;
+    --info-color: #0dcaf0;
+    --dark-color: #212529;
+    --light-color: #f8f9fa;
+    --white-75: rgba(255, 255, 255, 0.75);
+}
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body 
+{
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6 
+{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.display-4, .display-5 
+{
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+/* Navigation Styles */
+.navbar 
+{
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 1rem 0;
+}
+
+.navbar.scrolled 
+{
+    background: rgba(13, 110, 253, 0.95) !important;
+    padding: 0.5rem 0;
+}
+
+.navbar-brand 
+{
+    font-size: 1.5rem;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+}
+
+.nav-link 
+{
+    font-weight: 500;
+    position: relative;
+    transition: all 0.3s ease;
+    padding: 0.5rem 1rem !important;
+    font-family: 'Inter', sans-serif;
+}
+
+.nav-link:hover, .nav-link.active 
+{
+    color: #fff !important;
+    transform: translateY(-2px);
+}
+
+.nav-link::after 
+{
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover::after, .nav-link.active::after 
+{
+    width: 80%;
+    left: 10%;
+}
+
+/* Hero Section */
+.hero-section 
+{
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before 
+{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 1;
+}
+
+.hero-section .container 
+{
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content 
+{
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero-card 
+{
+    background: white;
+    padding: 3rem 2rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    animation: fadeInRight 1s ease-out 0.3s both;
+}
+
+.hero-card:hover 
+{
+    transform: translateY(-10px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
+}
+
+.hero-buttons .btn 
+{
+    transition: all 0.3s ease;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+}
+
+.hero-buttons .btn:hover 
+{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.stats-row h4 
+{
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Service Cards */
+.service-card 
+{
+    transition: all 0.3s ease;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.service-card:hover 
+{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+.service-icon 
+{
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover .service-icon 
+{
+    transform: scale(1.1) rotate(5deg);
+}
+
+.service-card .card-title 
+{
+    font-family: 'Poppins', sans-serif;
+    color: #2c3e50;
+}
+
+.service-card .card-text 
+{
+    font-family: 'Inter', sans-serif;
+}
+
+/* About Section */
+.feature-icon 
+{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.stat-item 
+{
+    transition: all 0.3s ease;
+}
+
+.stat-item:hover 
+{
+    transform: scale(1.05);
+}
+
+.stat-item h3 
+{
+    font-family: 'Poppins', sans-serif;
+}
+
+.feature-item h5 
+{
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+}
+
+.feature-item p 
+{
+    font-family: 'Inter', sans-serif;
+}
+
+/* Testimonials */
+.testimonial-card 
+{
+    background-color:#ffffff;
+    color: #212529;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    overflow: visible;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    opacity: 1;
+    transform: translateY(20px);
+    transition:all 0.3s ease;
+}
+
+.testimonial-card:hover 
+{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+
+
+
+.client-avatar 
+{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.testimonial-card .card-text 
+{
+    font-family: 'Inter', sans-serif;
+    font-style: italic;
+}
+
+.testimonial-card.fade-in 
+{
+    opacity: 1;
+    transform: translateY(0);
+    display: block;
+}
+
+.client-info h6 
+{
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Contact Section */
+.contact-icon 
+{
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.form-control, .form-select 
+{
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+    padding: 12px 15px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+.form-control:focus, .form-select:focus 
+{
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+    transform: translateY(-2px);
+}
+
+.form-label 
+{
+    font-family: 'Poppins', sans-serif;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.contact-info h5 
+{
+    font-family: 'Poppins', sans-serif;
+    color: #2c3e50;
+}
+
+/* Buttons */
+.btn 
+{
+    font-weight: 500;
+    border-radius: 50px;
+    padding: 12px 30px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.9rem;
+    font-family: 'Inter', sans-serif;
+}
+
+.btn:hover 
+{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-lg 
+{
+    padding: 15px 35px;
+    font-size: 1rem;
+}
+
+/* Footer */
+footer 
+{
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%) !important;
+}
+
+footer h5, footer h6 
+{
+    font-family: 'Poppins', sans-serif;
+}
+
+footer p, footer li 
+{
+    font-family: 'Inter', sans-serif;
+}
+
+.social-links a 
+{
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.social-links a:hover 
+{
+    color: var(--primary-color) !important;
+    transform: translateY(-3px);
+}
+
+/* Animations */
+@keyframes fadeInUp 
+{
+    from 
+    {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to 
+    {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInRight 
+{
+    from 
+    {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to 
+    {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.fade-in 
+{
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease;
+}
+
+.fade-in.show 
+{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) 
+{
+    .hero-section {
+        text-align: center;
+        padding-top: 100px;
+        min-height: auto;
+        padding-bottom: 50px;
+    }
+    
+    .display-4 
+    {
+        font-size: 2.5rem;
+    }
+    
+    .display-5 
+    {
+        font-size: 2rem;
+    }
+    
+    .hero-buttons .btn 
+    {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .hero-card 
+    {
+        margin-top: 30px;
+        padding: 2rem 1.5rem;
+    }
+    
+    .navbar-brand 
+    {
+        font-size: 1.3rem;
+    }
+    
+    .service-icon 
+    {
+        width: 70px;
+        height: 70px;
+        font-size: 1.8rem;
+    }
+    
+    .contact-icon 
+    {
+        width: 50px;
+        height: 50px;
+        font-size: 1.3rem;
+    }
+    
+    .feature-icon 
+    {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+    
+    .client-avatar 
+    {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+    
+    .stats-row .col-4 
+    {
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 576px) 
+{
+    .display-4 
+    {
+        font-size: 2rem;
+    }
+    
+    .display-5 
+    {
+        font-size: 1.75rem;
+    }
+    
+    .lead 
+    {
+        font-size: 1.1rem;
+    }
+    
+    .hero-card 
+    {
+        padding: 1.5rem 1rem;
+    }
+    
+    .card-body 
+    {
+        padding: 1.5rem !important;
+    }
+    
+    .py-5 
+    {
+        padding-top: 3rem !important;
+        padding-bottom: 3rem !important;
+    }
+    
+    .btn 
+    {
+        font-size: 0.8rem;
+        padding: 10px 25px;
+    }
+    
+    .btn-lg 
+    {
+        font-size: 0.9rem;
+        padding: 12px 30px;
+    }
+    
+    .navbar-toggler 
+    {
+        border: none;
+        padding: 0.25rem 0.5rem;
+    }
+    
+    .service-card .card-body 
+    {
+        padding: 2rem 1rem !important;
+    }
+    
+    .contact-info .card-body 
+    {
+        padding: 2rem 1rem !important;
+    }
+}
+
+/* Utility Classes */
+.text-white-75 
+{
+    color: var(--white-75) !important;
+}
+
+.shadow-lg 
+{
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
+
+/* Smooth Scrolling Enhancement */
+html 
+{
+    scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar 
+{
+    width: 8px;
+}
+
+::-webkit-scrollbar-track 
+{
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb 
+{
+    background: var(--primary-color);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover 
+{
+    background: #0056b3;
+}
+
+/* Loading States */
+.loading 
+{
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Focus States for Accessibility */
+.btn:focus,
+.form-control:focus,
+.form-select:focus 
+{
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* Print Styles */
+@media print 
+{
+    .navbar,
+    .btn,
+    footer 
+    {
+        display: none !important;
+    }
+    
+    .hero-section 
+    {
+        min-height: auto;
+        padding: 0;
+        background: white !important;
+    }
+    
+    * {
+        color: black !important;
+        background: white !important;
+    }
+}
